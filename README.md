@@ -126,6 +126,19 @@ An open-source digital registry platform for African courts, designed for low-re
 
 ---
 
+
+## 💻 Technical Portfolio — Data Science & Applied AI
+
+The research programme is supported by a complementary technical portfolio covering data analysis, statistical learning, machine learning, deep learning, NLP, generative AI, data pipelines, API engineering and decision-support applications.
+
+- **[Technical Portfolio — Data Science, Machine Learning & Applied AI](TECHNICAL_DATA_SCIENCE_PORTFOLIO.md)** — curated catalogue of prototypes, learning labs, applied systems, technologies and evidence-based maturity levels.
+- **[Strategic Doctoral Intelligence & Governance Dashboard](https://github.com/lioneldyla/data-agents)** — active Python/Streamlit development with multi-source data ingestion, explainable scoring, strategic reasoning, operational memory and a FastAPI/PostgreSQL pilot hub.
+- **[Monitor the Reactor](https://github.com/lioneldyla/monitor-the-reactor)** — Le Wagon capstone concept for industrial anomaly detection. The repository currently needs source-code consolidation before it can be described as a complete deployed pipeline.
+
+The catalogue explicitly separates learning exercises from prototypes, applied demonstrators and controlled pilots. It does not imply that all listed repositories are production systems.
+
+---
+
 ## 📁 Repository Structure
 
 ```

@@ -56,6 +56,15 @@ The programme articulates around three interdependent pillars:
 
 ---
 
+
+## Technical Portfolio
+
+Explore the [Data Science, Machine Learning & Applied AI technical portfolio](../TECHNICAL_DATA_SCIENCE_PORTFOLIO.md), including learning labs, applied prototypes, engineering projects and their evidence-based maturity levels.
+
+Featured implementation: [data-agents — Strategic Doctoral Intelligence & Governance Dashboard](https://github.com/lioneldyla/data-agents).
+
+---
+
 ## Open Science
 
 This infrastructure embraces Open Science principles. Research dissemination follows:

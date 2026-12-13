@@ -9,6 +9,12 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+- Added a technical portfolio catalogue for Data Science, Machine Learning, applied AI and engineering prototypes.
+- Linked the data-agents Strategic Intelligence work and documented evidence-based maturity levels.
+- Updated the research software index to distinguish active development, pilots, learning exercises and planned tools.
+
+
 - WP01 full manuscript — in preparation
 - WP02 outline — in preparation
 - JDGF Framework documentation — in development

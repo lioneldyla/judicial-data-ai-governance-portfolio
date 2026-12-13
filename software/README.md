@@ -2,90 +2,45 @@
 
 ## Judicial Data & AI Governance Research Portfolio
 
-> Layer 9 — Research Software & Open-Source Tools | Research Digital Infrastructure (RDI)
+> Research Software & Applied Technical Systems | Research Digital Infrastructure (RDI)
 
----
+This directory indexes software and technical prototypes that support the **Data Governance for Intelligent Justice Systems** research programme. The detailed catalogue, including learning labs and evidence-based maturity levels, is maintained in [TECHNICAL_DATA_SCIENCE_PORTFOLIO.md](../TECHNICAL_DATA_SCIENCE_PORTFOLIO.md).
 
-## Overview
+## Current portfolio
 
-This directory documents all research software and open-source tools developed within the **Data Governance for Intelligent Justice Systems** research programme.
-
-Research software supports judicial analytics, data governance, AI governance, decision support systems, and knowledge management in justice institutions.
-
----
-
-## Status
-
-| Field | Details |
-|---|---|
-| Directory | `software/` |
-| Phase | Phase II — Scientific Consolidation (2027+) |
-| Status | **Planned** |
-| License | To be specified per project |
-
----
-
-## Research Software Projects
-
-| ID | Project | Description | Status |
+| ID | Project | Description | Evidence-based status |
 |---|---|---|---|
-| SW01 | SPJEJ Data Platform | Statistical Platform for Justice Data | In Development |
-| SW02 | CS GREFFE OS | Open-Source Greffe Management System | In Development |
-| SW03 | AI PhD Agent | AI Research Assistant for PhD Workflows | In Development |
-| SW04 | JDGF Assessment Tool | Judicial Data Governance Maturity Assessment | Planned |
+| SW01 | [Strategic Doctoral Intelligence & Governance Dashboard](https://github.com/lioneldyla/data-agents) | Multi-source data ingestion, normalization, explainable scoring, strategic reasoning, Streamlit cockpit, workflow and operational memory. | Active development |
+| SW02 | [Strategic Intelligence Hub](https://github.com/lioneldyla/data-agents/tree/main/apps/strategic-dashboard/hub) | Authenticated FastAPI service, PostgreSQL persistence, evidence, assessments, human decisions and action traceability. | Pilot implementation; acceptance checks pending |
+| SW03 | [LEKEN.CI](https://github.com/lioneldyla/Leken.ci) | Modular service discovery and matching platform with data-quality, privacy and operator workflows. | Deployed pilot / controlled acceptance |
+| SW04 | [Monitor the Reactor](https://github.com/lioneldyla/monitor-the-reactor) | Industrial anomaly-detection capstone concept with an intended ML/API/dashboard architecture. | Source-code consolidation required |
+| SW05 | [CS GREFFE OS](https://github.com/lioneldyla/cs-greffe-os-cloud) | Open-source court registry system concept for African judiciaries. | Repository exists; scope and implementation maturity require separate audit |
+| SW06 | JDGF Assessment Toolkit | Judicial data-governance maturity assessment and institutional diagnostic tooling. | Planned / research design |
+| SW07 | Data Science & ML Learning Labs | Regression, classification, preprocessing, deep learning, NLP, time series and reinforcement-learning exercises. | Learning exercises and notebooks |
 
----
+## Technical domains
 
-## Directory Structure
+- Data acquisition, validation, cleaning and exploratory analysis
+- Statistical learning, regression, classification and model evaluation
+- Feature engineering and reproducible preprocessing
+- Neural networks, CNNs, RNNs and transfer learning
+- NLP, embeddings, LLM APIs, RAG concepts and AI agents
+- Time-series analysis, forecasting and reinforcement learning
+- Python applications, REST APIs and interactive dashboards
+- PostgreSQL/Neon, SQLite, Docker, GitHub Actions and cloud deployment patterns
+- Data governance, traceability, human review and responsible AI
 
-Each software project will be organized in its own subdirectory:
+## Quality and reporting principles
 
-```
-software/
-  SW01-SPJEJ/
-    README.md
-    LICENSE
-    CITATION.md
-    CHANGELOG.md
-    docs/
-    src/
-    tests/
-  SW02-CS-GREFFE-OS/
-    README.md
-    LICENSE
-    ...
-```
-
----
-
-## Software Quality Standards
-
-All research software in this portfolio:
-
-- Includes source code documentation
-- Provides reproducibility instructions
-- Specifies license terms
-- Includes citation metadata
-- Follows responsible AI principles where applicable
-- Is version-controlled with semantic versioning
-
----
-
-## Licensing
-
-Software licensing will be specified per project. Preferred open-source licenses include:
-- MIT License
-- Apache 2.0
-- GNU GPL v3
-
----
+- State the actual implementation boundary and maturity level.
+- Distinguish notebook exercises from independent applications.
+- Document datasets, provenance, dependencies and reproducibility.
+- Publish test and deployment evidence where available.
+- Never expose confidential judicial, personal or restricted data.
+- Do not claim production readiness without operational validation and acceptance.
 
 ## Maintainer
 
-**DJORO Yoboukoua Lionel Arnaud**
-Researcher in Judicial Data Governance and Artificial Intelligence for Justice Systems
+**DJORO Yoboukoua Lionel Arnaud**  
+Judicial Data Governance · Digital Justice · Data Science & Applied AI  
 ORCID: [0009-0007-3762-9792](https://orcid.org/0009-0007-3762-9792)
-
----
-
-*Research software strengthens scientific reproducibility and institutional innovation.*
